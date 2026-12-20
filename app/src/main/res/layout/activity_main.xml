@@ -1,0 +1,134 @@
+﻿<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="24dp"
+        android:paddingVertical="28dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:drawableStart="@drawable/cap"
+            android:drawablePadding="12dp"
+            android:gravity="center_vertical"
+            android:text="Afeka  /  ExamCheck"
+            android:textColor="#116752"
+            android:textStyle="bold"
+            android:textSize="19sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="36dp"
+            android:text="Exam sign-in"
+            android:textColor="#142B24"
+            android:textSize="38sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Before you sign in, check all six requirements."
+            android:textColor="#52665F"
+            android:textSize="17sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:background="@drawable/requirements"
+            android:orientation="vertical"
+            android:paddingHorizontal="20dp"
+            android:paddingVertical="14dp">
+
+            <TextView style="@style/Requirement"
+                android:drawableStart="@drawable/campus"
+                android:text="Be on the Afeka campus" />
+
+            <TextView style="@style/Requirement"
+                android:drawableStart="@drawable/plane"
+                android:text="Turn on airplane mode" />
+
+            <TextView style="@style/Requirement"
+                android:drawableStart="@drawable/mute"
+                android:text="Mute media volume" />
+
+            <TextView style="@style/Requirement"
+                android:drawableStart="@drawable/battery"
+                android:text="Keep battery above 40%" />
+
+            <TextView style="@style/Requirement"
+                android:drawableStart="@drawable/phone"
+                android:text="Use portrait mode" />
+
+            <TextView style="@style/Requirement"
+                android:drawableStart="@drawable/lock"
+                android:text="Turn off auto-rotate" />
+        </LinearLayout>
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="28dp"
+            android:layout_weight="1" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:labelFor="@id/pin"
+            android:text="Exam PIN"
+            android:textColor="#142B24"
+            android:textStyle="bold"
+            android:textSize="21sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Enter DDMM followed by the battery percentage."
+            android:textColor="#52665F"
+            android:textSize="16sp" />
+
+        <EditText
+            android:id="@+id/pin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="60dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/pin_field"
+            android:paddingHorizontal="18dp"
+            android:hint="Enter PIN"
+            android:textSize="18sp"
+            android:inputType="numberPassword"
+            android:maxLength="7" />
+
+        <Button
+            android:id="@+id/login"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="58dp"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/submit"
+            android:stateListAnimator="@null"
+            android:foreground="?android:attr/selectableItemBackground"
+            android:text="Sign in"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp" />
+
+        <TextView
+            android:id="@+id/message"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:accessibilityLiveRegion="polite"
+            android:textColor="#AC3225"
+            android:textSize="16sp" />
+    </LinearLayout>
+</ScrollView>
