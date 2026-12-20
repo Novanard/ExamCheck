@@ -10,4 +10,4 @@ Open this folder in Android Studio. Use a phone emulator such as Pixel 8 API 35.
 
 To demonstrate a failed check, change the charge to 40% and try again. Restore 73% and try an incorrect PIN.
 
-This is a classroom demonstration. The PIN is predictable and should not protect a real exam.
+
